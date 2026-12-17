@@ -1,6 +1,6 @@
 # NN — Diseño y fabricación 3D asistidos por IA
 
-**Proyecto personal de Paulo Sánchez · Prototipo funcional en beta privada**
+**Proyecto personal · Prototipo funcional en beta privada**
 
 NN permite partir de una idea o una referencia visual, definir las medidas de un objeto y revisar su modelo 3D antes de solicitar fabricación. El proyecto integra la experiencia del cliente y la gestión del taller.
 
