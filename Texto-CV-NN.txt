@@ -1,0 +1,5 @@
+NN — Plataforma de diseño y fabricación 3D asistida por IA | Proyecto personal
+
+Desarrollo integral de NN, desde la documentación funcional y la arquitectura hasta una plataforma web con Next.js, React, TypeScript y FastAPI/Python. Integración de agentes conversacionales, herramientas MCP, generación 2D/3D, editores CAD, autenticación Google y pagos de prueba con Mercado Pago. Implementación de visor 3D, gestión de pedidos mediante Kanban, persistencia con SQLAlchemy/SQLite, pruebas automatizadas y entorno local con Docker.
+
+Estado: prototipo funcional en beta privada. Desarrollo con asistencia de IA.
